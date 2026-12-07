@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>My AI Chatbot</title>
+</head>
+<body>
+
+```
+<h1>🤖 My AI Chatbot</h1>
+<p>Hi! Welcome to my chatbot. Ask me anything!</p>
+
+<div>
+    <h3>Chat Messages</h3>
+
+   {% for chat in chat_history %}
+    <p><strong>You:</strong> {{ chat.user }}</p>
+    <p><strong>Bot:</strong> {{ chat.bot }}</p>
+    <hr> {% endfor %}
+</div>
+
+<form action="/chat" method="POST">
+    <input type="text" name="user_message"
+           placeholder="Type your message here..."
+           required>
+
+    <button type="submit">Send 📩</button>
+</form>
+```
+
+</body>
+</html>
+
