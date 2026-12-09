@@ -13,13 +13,6 @@ if not api_key:
 
 client = genai.Client(api_key=api_key)
 
-print("Gemini client configured successfully!")
-response = client.models.generate_content(
-    model="gemini-3.5-flash-lite",
-    contents="Hello Gemini! Introduce yourself in one sentence."
-)
-
-print(response.text)
 
 from flask import Flask, render_template,request,session
 app = Flask(__name__, template_folder="templates")
